@@ -1,4 +1,4 @@
-# Class7-Auto Scaing Group (ASG)
+# Auto Scaing Group (ASG)
 
 create (terraform files).tf files:
 
